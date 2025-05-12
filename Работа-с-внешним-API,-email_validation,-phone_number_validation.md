@@ -64,6 +64,9 @@ async def validate_email(email: str) -> bool:
             return content.get('is_smtp_valid', dict()).get('value', False)
 ```
 
+> params: email (str)
+
+> returns: bool
 
 # RUS:
 Валидация номера телефона представлена асинхронной функцией, которая обращается к [abstractapi](https://phonevalidation.abstractapi.com/v1/) (ресурс проверяет корректность) и возвращает True или False в зависимости от результата:

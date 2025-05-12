@@ -1,5 +1,5 @@
 # ENG:
-Phone number validation is represented by an asynchronous function that accesses the [abstractapi](https://phonevalidation.abstractapi.com/v1 /) (the resource verifies correctness) and returns True or False, depending on the result:
+Phone number validation is represented by an asynchronous function that accesses the [abstractapi](https://phonevalidation.abstractapi.com/v1/) (the resource verifies correctness) and returns True or False, depending on the result:
 
 ```python
 async def validate_phone_number(phone_number: str) -> bool:
@@ -35,7 +35,7 @@ async def validate_phone_number(phone_number: str) -> bool:
 > returns: bool
 ***
 
-Email validation is represented by an asynchronous function that accesses the [abstractapi](https://email validation.abstractapi.com/v1 ) (the resource verifies correctness) and returns True or False, depending on the result:
+Email validation is represented by an asynchronous function that accesses the [abstractapi](https://email validation.abstractapi.com/v1) (the resource verifies correctness) and returns True or False, depending on the result:
 
 ```python
 async def validate_email(email: str) -> bool:
